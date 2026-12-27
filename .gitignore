@@ -1,0 +1,11 @@
+dist/
+stage/
+backup/
+*.log
+*.exe
+config.ini
+campus_config.json
+campus_state.json
+background_custom.*
+Thumbs.db
+.DS_Store
